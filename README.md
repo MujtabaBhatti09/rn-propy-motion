@@ -53,7 +53,7 @@ import { Text } from 'rn-propy-wind';
   initial={{ opacity: 0, translateY: 20 }}
   animate={{ opacity: 1, translateY: 0 }}
   transition={{ type: 'spring', damping: 14, stiffness: 120 }}
-  bg="white" rounded="xl" p={4} shadow="md"
+  bg="white" rounded="xl" p="4" shadow="md"
 >
   <Text bold>Fades and slides in on mount</Text>
 </MotionView>
@@ -102,7 +102,7 @@ const [open, setOpen] = useState(false);
 
 // Animated gradient banner
 <MotionView gradientColors={['orange.400', 'pink.500']} useAngle angle={135}
-  initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} rounded="2xl" p={6} />
+  initial={{ scale: 0.9, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} rounded="2xl" p="6" />
 
 // Frosted glass card
 <MotionView blurType="light" blurAmount={20} initial={{ opacity: 0 }} animate={{ opacity: 1 }} rounded="xl" overflow="hidden" />

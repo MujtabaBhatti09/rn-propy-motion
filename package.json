@@ -15,7 +15,8 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "SKILL.md"
   ],
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react-native-reanimated --external react-native-gesture-handler --external rn-propy-wind",
