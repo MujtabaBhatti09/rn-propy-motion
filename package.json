@@ -1,0 +1,82 @@
+{
+  "name": "rn-propy-motion",
+  "version": "0.1.0",
+  "description": "Reanimated-powered MotionView (initial/animate/transition, optional gradient & blur) and SwipeableBox for React Native, styled with rn-propy-wind utility props. Requires react-native-reanimated.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react-native-reanimated --external react-native-gesture-handler --external rn-propy-wind",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "reanimated",
+    "react-native-reanimated",
+    "animation",
+    "motion",
+    "gesture-handler",
+    "rn-propy-wind",
+    "swipeable",
+    "typescript"
+  ],
+  "author": "MujtabaBhatti09",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MujtabaBhatti09/rn-propy-motion.git"
+  },
+  "homepage": "https://github.com/MujtabaBhatti09/rn-propy-motion#readme",
+  "bugs": {
+    "url": "https://github.com/MujtabaBhatti09/rn-propy-motion/issues"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.70.0",
+    "react-native-reanimated": ">=3.0.0",
+    "react-native-gesture-handler": ">=2.0.0",
+    "rn-propy-wind": ">=0.2.0",
+    "react-native-linear-gradient": ">=2.6.0",
+    "@react-native-community/blur": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native-linear-gradient": {
+      "optional": true
+    },
+    "@react-native-community/blur": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@react-native-community/blur": "^4.4.1",
+    "@types/react": "^19.2.0",
+    "react": "19.2.3",
+    "react-native": "0.87.1",
+    "react-native-linear-gradient": "^2.8.3",
+    "tsup": "^8.3.5",
+    "typescript": "^5.6.3",
+    "react-native-reanimated": "^4.6.0",
+    "react-native-gesture-handler": "^3.3.0",
+    "rn-propy-wind": "^0.2.0"
+  },
+  "engines": {
+    "node": ">= 18"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
